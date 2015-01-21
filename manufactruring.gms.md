@@ -1,4 +1,4 @@
-``` ampl
+``` applescript
 
 $title Manufacturing Example  to maximize the profit
 
