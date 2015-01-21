@@ -9,3 +9,5 @@
 
 #### Prerequisite Courses
 ****
+
++ [Single Variable Calculus](https://github.com/dtripathy10/GAMS-Sample/wiki/Single-Variable-Calculus)
