@@ -68,9 +68,11 @@ Equations
     resource_constraint(machine) constraint impose by machine
     market_constraint(product) constraint impose by market ;
 
-cost .. tottal_profit =e= sum((product), product_unit(product)*product_profit(product)) ;
+cost .. tottal_profit =e= sum((product), product_unit(product)
+                                *product_profit(product)) ;
 
-resource_constraint(machine) .. sum(product, product_unit(product)*constraint(machine,product)) =l= machine_availability(machine) ;
+resource_constraint(machine) .. sum(product, product_unit(product)*constraint(machine,product)) 
+                                      =l= machine_availability(machine) ;
 
 market_constraint(product) .. product_unit(product) =l= market_constrint(product) ;
 
