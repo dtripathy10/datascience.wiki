@@ -1,1 +1,1 @@
-[Grain supply chain model for India](data/wiki/agriculture.png)
+(![Grain supply chain model for India](data/wiki/agriculture.png))
