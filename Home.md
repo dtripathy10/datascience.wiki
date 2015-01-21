@@ -3,5 +3,5 @@ To create a paragraph, simply create a block of text that is not separated by on
 
 If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
 
-<img src="http://latex.codecogs.com/gif.latex?\sum&space;\frac{a}{b}"/>
+<img src="http://latex.codecogs.com/gif.latex?\sum&space;\frac{a}{b}" title="\sum \frac{a}{b}" />
 
