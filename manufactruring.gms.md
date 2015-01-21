@@ -1,4 +1,4 @@
-``` ini
+``` php
 
 $title Manufacturing Example  to maximize the profit
 
