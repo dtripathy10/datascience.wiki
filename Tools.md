@@ -2,7 +2,7 @@
 #### Documentation and Presentation Cloud Software
 ****
 
-StackEdit stores your documents in your browser, which means all your documents are automatically saved locally and are accessible offline!
+It contains the cloud tools related to writing document and presentation.
 
 > + https://stackedit.io/
 > + https://pages.github.com/
