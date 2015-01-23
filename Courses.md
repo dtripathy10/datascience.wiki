@@ -28,6 +28,9 @@
 
 + [Machine Learning](https://www.youtube.com/playlist?list=PLA89DCFA6ADACE599)
 
+#### Online Course on Probability and Statistics
+****
+
 #### [NPTEL](http://nptel.ac.in/)
 
 + [Performance Evaluation of Computer Systems](http://nptel.ac.in/courses/106106048/)
