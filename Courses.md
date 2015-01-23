@@ -10,7 +10,7 @@
 + [Math 4: Math for Economists](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
 
 
-#### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
+##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
 + [Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
 
@@ -31,7 +31,7 @@
 #### Online Video Course on Probability and Statistics
 ****
 
-#### [NPTEL](http://nptel.ac.in/)
+##### [NPTEL](http://nptel.ac.in/)
 
 + [Performance Evaluation of Computer Systems](http://nptel.ac.in/courses/106106048/)
 
@@ -45,13 +45,13 @@
 
 + [Regression Analysis](http://nptel.ac.in/courses/111105042/36)
 
-#### [Harvard](https://www.youtube.com/user/Harvard)
+#####  [Harvard](https://www.youtube.com/user/Harvard)
 
 + [Statistics 110: Probability](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo)
 
 + [Regression Analysis](http://nptel.ac.in/courses/111105042/36)
 
-#### [Youtube](https://www.youtube.com/)
+#####  [Youtube](https://www.youtube.com/)
 
 + [Probability for Math Science](https://www.youtube.com/playlist?list=PL5BE09709EECF36AA)
 
@@ -104,7 +104,7 @@
 
 + [Convex Optimzation](https://class.stanford.edu/courses/Engineering/CVX101/Winter2014/about)
 
-### Book
+#### Book
 ****
 
 ##### [Mathematical Optimization](https://github.com/dtripathy10/Mathematical-Optimization/wiki/Courses#online-video-course-on-mathematical-optimization)
