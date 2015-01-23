@@ -24,4 +24,6 @@
 
 + [Introduction to Algorithms](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/)
 
++ [Artificial Intelligence](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/)
 
++ [Machine Learning](https://www.youtube.com/playlist?list=PLA89DCFA6ADACE599)
