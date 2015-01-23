@@ -31,3 +31,7 @@
 #### [NPTEL](http://nptel.ac.in/courses.php?disciplineId=106)
 
 + [Performance Evaluation of Computer Systems](http://nptel.ac.in/courses/106106048/)
+
+#### [Youtube](https://www.youtube.com/)
+
++ [Probability for Math Science](https://www.youtube.com/playlist?list=PL5BE09709EECF36AA)
