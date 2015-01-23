@@ -28,9 +28,11 @@
 
 + [Machine Learning](https://www.youtube.com/playlist?list=PLA89DCFA6ADACE599)
 
-#### [NPTEL](http://nptel.ac.in/courses.php?disciplineId=106)
+#### [NPTEL](http://nptel.ac.in/)
 
 + [Performance Evaluation of Computer Systems](http://nptel.ac.in/courses/106106048/)
+
++ [Probability and Statistics](http://nptel.ac.in/courses/111105041/)
 
 #### [Youtube](https://www.youtube.com/)
 
