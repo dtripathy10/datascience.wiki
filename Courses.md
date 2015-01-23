@@ -42,6 +42,14 @@
 
 + [Regression Analysis](http://nptel.ac.in/courses/111105042/36)
 
+#### [Harvard](https://www.youtube.com/user/Harvard)
+
++ [Statistics 110: Probability](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo)
+
++ [Regression Analysis](http://nptel.ac.in/courses/111105042/36)
+
 #### [Youtube](https://www.youtube.com/)
 
 + [Probability for Math Science](https://www.youtube.com/playlist?list=PL5BE09709EECF36AA)
+
++ [Introductory Probability and Statistics for Business](https://www.youtube.com/playlist?list=PL02A86BB93BE23D65)
