@@ -57,7 +57,7 @@
 
 + [Introductory Probability and Statistics for Business](https://www.youtube.com/playlist?list=PL02A86BB93BE23D65)
 
-### Online Video Course on Mathematical Optimization
+#### Online Video Course on Mathematical Optimization
 ****
 ##### [NPTEL](http://nptel.ac.in/)
 
@@ -107,7 +107,8 @@
 ### Book
 ****
 
-##### [Mathematical Optimization](https://www.coursera.org/)
+##### [Mathematical Optimization](https://github.com/dtripathy10/Mathematical-Optimization/wiki/Courses#online-video-course-on-mathematical-optimization)
+
 + [Applied Mathematical Programming.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Applied%20Mathematical%20Programming.pdf)
 
 + [Introduction to Linear Optimization.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Introduction%20to%20Linear%20Optimization.pdf)
