@@ -12,4 +12,6 @@
 
 #### [OCW](http://ocw.mit.edu/courses/mathematics/)
 
-+ [Single Variable Calculus](https://github.com/dtripathy10/GAMS-Sample/wiki/Single-Variable-Calculus)
++ [Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
+
++ [Multivariable Calculus](http://ocw.mit.edu/courses/mathematics/18-02-multivariable-calculus-fall-2007/index.htm)
