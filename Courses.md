@@ -1,15 +1,6 @@
 #### Online Video Course on Mathematical Prerequisite
 ****
 
-+ [Optimization Methods in Management Science](http://ocw.mit.edu/courses/sloan-school-of-management/15-053-optimization-methods-in-management-science-spring-2013/index.htm)
-
-+ [Applied Mathematcs](http://am121.seas.harvard.edu/)
-
-+ [Integer Linear Program](http://home.deib.polimi.it/malucell/didattica/appunti/4ENG.pdf)
-
-+ [Math 4: Math for Economists](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
-
-
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
 + [Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
@@ -104,6 +95,14 @@
 
 + [Convex Optimzation](https://class.stanford.edu/courses/Engineering/CVX101/Winter2014/about)
 
+##### [Miscellaneous](http://en.wiktionary.org/wiki/miscellaneous)
++ [Optimization Methods in Management Science](http://ocw.mit.edu/courses/sloan-school-of-management/15-053-optimization-methods-in-management-science-spring-2013/index.htm)
+
++ [Applied Mathematcs](http://am121.seas.harvard.edu/)
+
++ [Integer Linear Program](http://home.deib.polimi.it/malucell/didattica/appunti/4ENG.pdf)
+
++ [Math 4: Math for Economists](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
 #### Book
 ****
 
