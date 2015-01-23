@@ -7,6 +7,12 @@
 
 + [Integer Linear Program](http://home.deib.polimi.it/malucell/didattica/appunti/4ENG.pdf)
 
-+ [Single Variable Calculus](https://github.com/dtripathy10/GAMS-Sample/wiki/Single-Variable-Calculus)
+
 
 + [Math 4: Math for Economists](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
+
+
+#### OCW
+*****
+
++ [Single Variable Calculus](https://github.com/dtripathy10/GAMS-Sample/wiki/Single-Variable-Calculus)
