@@ -1,4 +1,4 @@
-#### Online Video Course on Mathematical Optimization and Prerequisite
+#### Online Video Course on Mathematical Prerequisite
 ****
 
 + [Optimization Methods in Management Science](http://ocw.mit.edu/courses/sloan-school-of-management/15-053-optimization-methods-in-management-science-spring-2013/index.htm)
