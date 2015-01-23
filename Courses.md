@@ -10,7 +10,7 @@
 + [Math 4: Math for Economists](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
 
 
-#### [OCW](http://ocw.mit.edu/courses/mathematics/)
+#### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
 + [Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
 
