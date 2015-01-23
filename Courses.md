@@ -3,7 +3,7 @@
 
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
-- [ ] [Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
++ [x] [Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
 
 + [Multivariable Calculus](http://ocw.mit.edu/courses/mathematics/18-02-multivariable-calculus-fall-2007/index.htm)
 
