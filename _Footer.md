@@ -1,5 +1,2 @@
 
-***
 _Debabrata Tripathy_
-
-***
