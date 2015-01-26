@@ -41,7 +41,7 @@
 
 ##### Lectures
 
-+ [ ] [Optimization (CMU-CS)](https://www.cs.cmu.edu/~ggordon/10725-F12/index.html)
++ [X] [Optimization (CMU-CS)](https://www.cs.cmu.edu/~ggordon/10725-F12/index.html)
 
 + [ ] [Numerical Optimization(NPTEL-CS)](http://nptel.ac.in/courses/106108056/)
 
