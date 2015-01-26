@@ -2,7 +2,6 @@
 ****
 
 #### Linear Algebra
-****
 
 + [x] [Linear Algebra (Princeton)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7w7ZrTZ-pWWk4-AOkiGEGp)
 
