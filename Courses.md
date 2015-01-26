@@ -4,13 +4,13 @@
 
 + [ ] [Calculus](Calculus)
 
-+ [X] [Linear Algebra](Courses#linear-algebra)
-
 + [ ] [Probability](Probability)
 
 + [ ] [Statistics](Statistics)
 
-##### Application
+##### Computation
+
++ [X] [Linear Algebra](Courses#linear-algebra)
 
 + [X] [Optimization](Courses#optimization)
 
