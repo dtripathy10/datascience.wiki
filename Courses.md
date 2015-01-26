@@ -4,7 +4,7 @@
 #### Linear Algebra
 ****
 
-+ [] [Linear Algebra (Princeton)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7w7ZrTZ-pWWk4-AOkiGEGp)
++ [ ] [Linear Algebra (Princeton)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7w7ZrTZ-pWWk4-AOkiGEGp)
 
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
