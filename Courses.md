@@ -73,7 +73,7 @@
 
 + [ ] [Applied Mathematcs (Harvard-Mathe)](http://am121.seas.harvard.edu/)
 
-+ [ ] [Math 4: Math for Economists (UCI-Mathe)](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
++ [ ] [Math 4: Math for Economists (UCI-Math)](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
 
 ##### Book
 
@@ -130,13 +130,4 @@
 
 + [ ] [Introductory Probability and Statistics for Business](https://www.youtube.com/playlist?list=PL02A86BB93BE23D65)
 
-#### Online Video Course on Mathematical Optimization
-****
 
-
-#### Book
-****
-
-
-
-##### [Mathematical Optimization](https://github.com/dtripathy10/Mathematical-Optimization/wiki/Courses#online-video-course-on-mathematical-optimization)
