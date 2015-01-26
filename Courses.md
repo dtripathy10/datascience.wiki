@@ -34,11 +34,11 @@
 
 + [ ] [Differential Equations (MIT)](http://ocw.mit.edu/courses/mathematics/18-03-differential-equations-spring-2010/index.htm)
 
-+ [ ] [Calculus Revisited: Single Variable Calculus](http://ocw.mit.edu/resources/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/)
++ [ ] [Calculus Revisited: Single Variable Calculus (MIT)](http://ocw.mit.edu/resources/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/)
 
-+ [ ] [Calculus Revisited: Multivariable Calculus](http://ocw.mit.edu/resources/res-18-007-calculus-revisited-multivariable-calculus-fall-2011/)
++ [ ] [Calculus Revisited: Multivariable Calculus (MIT)](http://ocw.mit.edu/resources/res-18-007-calculus-revisited-multivariable-calculus-fall-2011/)
 
-+ [ ] [Calculus Revisited: Complex Variables, Differential Equations, and Linear Algebra](http://ocw.mit.edu/resources/res-18-008-calculus-revisited-complex-variables-differential-equations-and-linear-algebra-fall-2011/)
++ [ ] [Calculus Revisited: Complex Variables, Differential Equations, and Linear Algebra (MIT)](http://ocw.mit.edu/resources/res-18-008-calculus-revisited-complex-variables-differential-equations-and-linear-algebra-fall-2011/)
 
 *************************************************************************
 
