@@ -2,9 +2,9 @@
 ****
 ##### Theory
 
-+ [X] [Linear Algebra](Courses#linear-algebra)
-
 + [ ] [Calculus](Calculus)
+
++ [X] [Linear Algebra](Courses#linear-algebra)
 
 + [ ] [Probability](Probability)
 
