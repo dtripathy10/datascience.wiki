@@ -4,7 +4,11 @@
 #### Linear Algebra
 ****
 
-+ [ ] [Linear Algebra (Princeton)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7w7ZrTZ-pWWk4-AOkiGEGp)
++ [x] [Linear Algebra (Princeton)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7w7ZrTZ-pWWk4-AOkiGEGp)
+
++ [ ] [Linear Algebra (MIT)](http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/)
+
++ [ ] [ Advanced Matrix Theory and Linear Algebra for Engineers (NPTEL)](http://nptel.ac.in/courses/] [Coding the Matrix: Linear Algebra through Computer Science Applications (Coursera)](https://www.coursera.org/course/matrix)
 
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
