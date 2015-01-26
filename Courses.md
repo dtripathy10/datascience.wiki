@@ -37,7 +37,53 @@
 
 
 ***************************************************************************************************
+#### [Optimization](Optimization)
 
+##### Lectures
+
++ [ ] [Optimization (CMU-CS)](https://www.cs.cmu.edu/~ggordon/10725-F12/index.html)
+
++ [ ] [Numerical Optimization(NPTEL-CS)](http://nptel.ac.in/courses/106108056/)
+
++ [ ] [Fundamentals of Operations Research(NPTEL-OR)](http://nptel.ac.in/courses/112106134/)
+
++ [ ] [Advanced Operations Research(NPTEL-OR)](http://nptel.ac.in/courses/112106131/)
+
++ [ ] [Foundations of Optimization(NPTEL-Math)](http://nptel.ac.in/courses/111104071/)
+ 
++ [ ] [Linear programming and Extensions(NPTEL-Math)](http://nptel.ac.in/courses/111104027/)
+
++ [ ] [Convex Optimization(NPTEL-Math)](http://nptel.ac.in/courses/111104068/)
+
++ [ ] [Convex Optimization I (Stanford)](http://stanford.edu/class/ee364a/)
+ 
++ [ ] [Convex Optimization II(Stanford)](http://stanford.edu/class/ee364b/)
+
++ [ ] [Stochastic Control(Stanford)](http://stanford.edu/class/ee365/)
+
++ [ ] [Linear and Integer Programming (Coursera)](https://www.coursera.org/course/linearprogramming)
+
++ [ ] [Linear and Discrete Optimization (Coursera)](https://www.coursera.org/course/linearopt)
+
++ [ ] [Discrete Optimization (Coursera)](https://www.coursera.org/course/optimization)
+
++ [ ] [Convex Optimzation (Coursera)](https://class.stanford.edu/courses/Engineering/CVX101/Winter2014/about)
+
++ [ ] [Optimization Methods in Management Science (MIT-OR)](http://ocw.mit.edu/courses/sloan-school-of-management/15-053-optimization-methods-in-management-science-spring-2013/index.htm)
+
++ [ ] [Applied Mathematcs (Harvard-Mathe)](http://am121.seas.harvard.edu/)
+
++ [ ] [Math 4: Math for Economists (UCI-Mathe)](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
+
+##### Book
+
++ [ ] [Applied Mathematical Programming.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Applied%20Mathematical%20Programming.pdf)
+
++ [ ] [Introduction to Linear Optimization.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Introduction%20to%20Linear%20Optimization.pdf)
+
++ [ ] [Optimization of Chemical Processes.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Optimization%20of%20Chemical%20Processes.pdf)
+
+***************************************************************************************************
 
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
@@ -86,55 +132,7 @@
 
 #### Online Video Course on Mathematical Optimization
 ****
-##### [NPTEL](http://nptel.ac.in/)
 
-+ [ ] [Numerical Optimization(CS)](http://nptel.ac.in/courses/106108056/)
-
-+ [ ] [Fundamentals of Operations Research(OR)](http://nptel.ac.in/courses/112106134/)
-
-+ [ ] [Advanced Operations Research(OR)](http://nptel.ac.in/courses/112106131/)
-
-+ [ ] [Foundations of Optimization(Math)](http://nptel.ac.in/courses/111104071/)
- 
-+ [ ] [Linear programming and Extensions(Math)](http://nptel.ac.in/courses/111104027/)
-
-+ [ ] [Convex Optimization(Math)](http://nptel.ac.in/courses/111104068/)
-
-##### [Stanford](http://stanford.edu/~boyd/)
-
-
-+ [ ] [Convex Optimization I](http://stanford.edu/class/ee364a/)
- 
-+ [ ] [Convex Optimization II](http://stanford.edu/class/ee364b/)
-
-+ [ ] [Stochastic Control](http://stanford.edu/class/ee365/)
-
-
-##### [CMU](https://www.cs.cmu.edu/)
-
-+ [ ] [Optimization](https://www.cs.cmu.edu/~ggordon/10725-F12/index.html)
- 
-
-
-##### [Coursera](https://www.coursera.org/)
-
-+ [ ] [Linear and Integer Programming](https://www.coursera.org/course/linearprogramming)
-
-+ [ ] [Linear and Discrete Optimization](https://www.coursera.org/course/linearopt)
-
-+ [ ] [Discrete Optimization](https://www.coursera.org/course/optimization)
-
-+ [ ] [Convex Optimzation](https://class.stanford.edu/courses/Engineering/CVX101/Winter2014/about)
-
-##### [Miscellaneous](http://en.wiktionary.org/wiki/miscellaneous)
-
-+ [ ] [Optimization Methods in Management Science](http://ocw.mit.edu/courses/sloan-school-of-management/15-053-optimization-methods-in-management-science-spring-2013/index.htm)
-
-+ [ ] [Applied Mathematcs](http://am121.seas.harvard.edu/)
-
-+ [ ] [Integer Linear Program](http://home.deib.polimi.it/malucell/didattica/appunti/4ENG.pdf)
-
-+ [ ] [Math 4: Math for Economists](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
 
 #### Book
 ****
@@ -142,9 +140,3 @@
 
 
 ##### [Mathematical Optimization](https://github.com/dtripathy10/Mathematical-Optimization/wiki/Courses#online-video-course-on-mathematical-optimization)
-
-+ [ ] [Applied Mathematical Programming.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Applied%20Mathematical%20Programming.pdf)
-
-+ [ ] [Introduction to Linear Optimization.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Introduction%20to%20Linear%20Optimization.pdf)
-
-+ [ ] [Optimization of Chemical Processes.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Optimization%20of%20Chemical%20Processes.pdf)
