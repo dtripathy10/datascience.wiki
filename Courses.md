@@ -117,6 +117,10 @@
 #### Book
 ****
 
+##### [Linear Algebra]()
+
++ [ ] [A First Course in Linear Algebra.pdf](http://linear.ups.edu/download/fcla-3.40-tablet.pdf)
+
 ##### [Mathematical Optimization](https://github.com/dtripathy10/Mathematical-Optimization/wiki/Courses#online-video-course-on-mathematical-optimization)
 
 + [ ] [Applied Mathematical Programming.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Applied%20Mathematical%20Programming.pdf)
