@@ -1,16 +1,19 @@
 #### Mathematics
 ****
+
+##### Analysis
+
 ##### Theory
 
 + [ ] [Calculus](Calculus)
+
++ [X] [Linear Algebra](Courses#linear-algebra)
 
 + [ ] [Probability](Probability)
 
 + [ ] [Statistics](Statistics)
 
 ##### Computation
-
-+ [X] [Linear Algebra](Courses#linear-algebra)
 
 + [X] [Optimization](Courses#optimization)
 
