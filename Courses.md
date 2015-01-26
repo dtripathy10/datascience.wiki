@@ -6,11 +6,11 @@
 
 + [X] [Linear Algebra](Courses#linear-algebra)
 
-+ [X] [Discrete Mathematics](Courses#Discrete-Mathematics)
-
 + [ ] [Probability](Probability)
 
 + [ ] [Statistics](Statistics)
+
++ [X] [Discrete Mathematics](Courses#Discrete-Mathematics)
 
 ##### Application
 
@@ -74,7 +74,7 @@
 
 
 ***************************************************************************************************
-#### [Linear Algebra](Courses#linear-algebra)
+#### [Discrete Mathematics](Courses#Discrete-Mathematics)
 
 ##### Lectures
 
