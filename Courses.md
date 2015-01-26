@@ -1,7 +1,9 @@
 #### Online Video Course on Mathematics
 ****
 
-##### :one: [Linear Algebra](http://en.wikipedia.org/wiki/Linear_algebra)
++ [x] [Linear Algebra](http://en.wikipedia.org/wiki/Linear_algebra)
+
+##### [Linear Algebra](http://en.wikipedia.org/wiki/Linear_algebra)
 
 + [x] [Linear Algebra (Princeton)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7w7ZrTZ-pWWk4-AOkiGEGp)
 
