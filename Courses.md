@@ -10,13 +10,13 @@
 
 + [ ] [Statistics](Statistics)
 
-+ [X] [Discrete Mathematics](Courses#discrete-mathematics)
-
 ##### Application
 
 + [X] [Optimization](Courses#optimization)
 
 + [X] [Numerical analysis](Courses#numerical-analysis)
+
++ [X] [Discrete Mathematics](Courses#discrete-mathematics)
 
 *************************************************************************
 
@@ -168,9 +168,6 @@
 + [ ] [Numerical methods of Ordinary and Partial Differential Equations](http://nptel.ac.in/courses/111105038/)
 
 ***************************************************************************************************
-
-##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
-
 
 #### Online Video Course on Probability and Statistics
 ****
