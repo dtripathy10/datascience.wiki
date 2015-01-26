@@ -11,7 +11,7 @@
 
 + [X] [Optimization](Courses#optimization)
 
-+ [X] [Numerical analysis](Courses#Numerical-analysis)
++ [X] [Numerical analysis](Courses#numerical-analysis)
 
 *************************************************************************
 
