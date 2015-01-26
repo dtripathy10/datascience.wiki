@@ -1,4 +1,4 @@
-#### Online Video Course on Mathematical Prerequisite
+#### Online Video Course on Mathematics
 ****
 
 #### Linear Algebra
