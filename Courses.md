@@ -1,7 +1,7 @@
 #### Mathematics
 ****
 
-+ [ ] [Linear Algebra](Courses#linear-algebra)
++ [X] [Linear Algebra](Courses#linear-algebra)
 
 + [ ] [Calculus](Calculus)
 
@@ -9,7 +9,7 @@
 
 + [ ] [Statistics](Statistics)
 
-+ [ ] [Optimization](Courses#optimization)
++ [X] [Optimization](Courses#optimization)
 
 *************************************************************************
 
