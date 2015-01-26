@@ -18,6 +18,18 @@
 
 *************************************************************************
 
+#### [Calculus](Courses#Calculus)
+
+##### Lectures
+
++ [ ] [Single Variable Calculus(MIT)](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
+
++ [ ] [Multivariable Calculus (MIT)](http://ocw.mit.edu/courses/mathematics/18-02-multivariable-calculus-fall-2007/index.htm)
+
++ [ ] [Differential Equations (MIT)](http://ocw.mit.edu/courses/mathematics/18-03-differential-equations-spring-2010/index.htm)
+
+*************************************************************************
+
 #### [Linear Algebra](Courses#linear-algebra)
 
 ##### Lectures
@@ -109,11 +121,7 @@
 
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
-+ [x] [Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
 
-+ [ ] [Multivariable Calculus](http://ocw.mit.edu/courses/mathematics/18-02-multivariable-calculus-fall-2007/index.htm)
-
-+ [ ] [Differential Equations](http://ocw.mit.edu/courses/mathematics/18-03-differential-equations-spring-2010/index.htm)
 
 + [ ] [Mathematics for Computer Science](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/index.htm)
 
