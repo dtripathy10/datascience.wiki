@@ -40,6 +40,10 @@
 
 + [ ] [Calculus Revisited: Complex Variables, Differential Equations, and Linear Algebra (MIT)](http://ocw.mit.edu/resources/res-18-008-calculus-revisited-complex-variables-differential-equations-and-linear-algebra-fall-2011/)
 
++ [ ] [Multivariable Calculus Series - UC Berkeley](https://www.youtube.com/playlist?list=PL76C4E49892DA89D6)
+
++ [ ] [Differential & Integral Calculus - UCLA](https://www.youtube.com/playlist?list=PL7854DBD2DB3B45A8) 
+
 *************************************************************************
 
 #### [Linear Algebra](Courses#linear-algebra)
