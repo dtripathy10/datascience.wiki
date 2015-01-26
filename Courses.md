@@ -11,6 +11,12 @@
 
 + [ ] [Coding the Matrix: Linear Algebra through Computer Science Applications (Coursera)](https://www.coursera.org/course/matrix)
 
++ [ ] [Introduction to Matrix Methods(Stanford)](http://stanford.edu/class/ee103/)
+
++ [ ] [Introduction to Linear Dynamical Systems(Stanford)](http://stanford.edu/class/ee263/)
+
++ [ ] [Linear Dynamical Systems(Stanford)](http://stanford.edu/class/ee363/)
+
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
 + [x] [Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
@@ -74,11 +80,6 @@
 
 ##### [Stanford](http://stanford.edu/~boyd/)
 
-+ [ ] [Introduction to Matrix Methods](http://stanford.edu/class/ee103/)
-
-+ [ ] [Introduction to Linear Dynamical Systems](http://stanford.edu/class/ee263/)
-
-+ [ ] [Linear Dynamical Systems](http://stanford.edu/class/ee363/)
 
 + [ ] [Convex Optimization I](http://stanford.edu/class/ee364a/)
  
@@ -123,4 +124,3 @@
 + [ ] [Introduction to Linear Optimization.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Introduction%20to%20Linear%20Optimization.pdf)
 
 + [ ] [Optimization of Chemical Processes.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Optimization%20of%20Chemical%20Processes.pdf)
-
