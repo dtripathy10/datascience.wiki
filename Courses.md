@@ -1,6 +1,11 @@
 #### Online Video Course on Mathematical Prerequisite
 ****
 
+#### Linear Algebra
+****
+
++ [] [Linear Algebra (Princeton)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7w7ZrTZ-pWWk4-AOkiGEGp)
+
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
 + [x] [Single Variable Calculus](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
