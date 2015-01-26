@@ -11,11 +11,11 @@
 
 + [ ] [Coding the Matrix: Linear Algebra through Computer Science Applications (Coursera)](https://www.coursera.org/course/matrix)
 
-+ [ ] [Introduction to Matrix Methods(Stanford)](http://stanford.edu/class/ee103/)
++ [ ] [Introduction to Matrix Methods (Stanford)](http://stanford.edu/class/ee103/)
 
-+ [ ] [Introduction to Linear Dynamical Systems(Stanford)](http://stanford.edu/class/ee263/)
++ [ ] [Introduction to Linear Dynamical Systems (Stanford)](http://stanford.edu/class/ee263/)
 
-+ [ ] [Linear Dynamical Systems(Stanford)](http://stanford.edu/class/ee363/)
++ [ ] [Linear Dynamical Systems (Stanford)](http://stanford.edu/class/ee363/)
 
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
