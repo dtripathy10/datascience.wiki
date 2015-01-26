@@ -1,5 +1,6 @@
 #### Mathematics
 ****
+##### Theory
 
 + [X] [Linear Algebra](Courses#linear-algebra)
 
@@ -8,6 +9,8 @@
 + [ ] [Probability](Probability)
 
 + [ ] [Statistics](Statistics)
+
+##### Application
 
 + [X] [Optimization](Courses#optimization)
 
