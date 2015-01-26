@@ -75,6 +75,8 @@
 
 + [ ] [Math 4: Math for Economists (UCI-Math)](http://ocw.uci.edu/courses/math_4_math_for_economists.html)
 
++ [ ] [Machine Learning](https://www.youtube.com/playlist?list=PLA89DCFA6ADACE599)
+
 ##### Book
 
 + [ ] [Applied Mathematical Programming.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Applied%20Mathematical%20Programming.pdf)
@@ -99,7 +101,7 @@
 
 + [ ] [Artificial Intelligence](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/)
 
-+ [ ] [Machine Learning](https://www.youtube.com/playlist?list=PLA89DCFA6ADACE599)
+
 
 #### Online Video Course on Probability and Statistics
 ****
@@ -129,4 +131,3 @@
 + [ ] [Probability for Math Science](https://www.youtube.com/playlist?list=PL5BE09709EECF36AA)
 
 + [ ] [Introductory Probability and Statistics for Business](https://www.youtube.com/playlist?list=PL02A86BB93BE23D65)
-
