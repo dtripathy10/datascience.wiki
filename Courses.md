@@ -1,4 +1,4 @@
-#### Online Video Course on Mathematics
+#### Mathematics
 ****
 
 + [ ] [Linear Algebra](Courses#linear-algebra)
@@ -13,7 +13,9 @@
 
 *************************************************************************
 
-##### [Linear Algebra](Courses#linear-algebra)
+#### [Linear Algebra](Courses#linear-algebra)
+
+##### Lectures
 
 + [x] [Linear Algebra (Princeton)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7w7ZrTZ-pWWk4-AOkiGEGp)
 
@@ -28,6 +30,11 @@
 + [ ] [Introduction to Linear Dynamical Systems (Stanford)](http://stanford.edu/class/ee263/)
 
 + [ ] [Linear Dynamical Systems (Stanford)](http://stanford.edu/class/ee363/)
+
+
+
++ [ ] [A First Course in Linear Algebra.pdf](http://linear.ups.edu/download/fcla-3.40-tablet.pdf)
+
 
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
 
@@ -129,9 +136,7 @@
 #### Book
 ****
 
-##### [Linear Algebra]()
 
-+ [ ] [A First Course in Linear Algebra.pdf](http://linear.ups.edu/download/fcla-3.40-tablet.pdf)
 
 ##### [Mathematical Optimization](https://github.com/dtripathy10/Mathematical-Optimization/wiki/Courses#online-video-course-on-mathematical-optimization)
 
