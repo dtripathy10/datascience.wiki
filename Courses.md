@@ -31,9 +31,12 @@
 
 + [ ] [Linear Dynamical Systems (Stanford)](http://stanford.edu/class/ee363/)
 
-##### Books
+##### Book
 
 + [ ] [A First Course in Linear Algebra.pdf](http://linear.ups.edu/download/fcla-3.40-tablet.pdf)
+
+
+***************************************************************************************************
 
 
 ##### [OCW](http://ocw.mit.edu/courses/audio-video-courses/)
