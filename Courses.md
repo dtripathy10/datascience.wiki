@@ -10,7 +10,7 @@
 
 + [ ] [Statistics](Statistics)
 
-+ [X] [Discrete Mathematics](Courses#Discrete-Mathematics)
++ [X] [Discrete Mathematics](Courses#discrete-mathematics)
 
 ##### Application
 
