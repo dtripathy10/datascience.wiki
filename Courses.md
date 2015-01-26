@@ -14,7 +14,7 @@
 
 + [X] [Optimization](Courses#optimization)
 
-+ [X] [Numerical analysis](Courses#numerical-analysis)
++ [X] [Numerical Analysis](Courses#numerical-analysis)
 
 + [X] [Discrete Mathematics](Courses#discrete-mathematics)
 
@@ -155,7 +155,7 @@
 + [ ] [Optimization of Chemical Processes.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Optimization%20of%20Chemical%20Processes.pdf)
 
 ***************************************************************************************************
-#### [Numerical analysis](Numerical analysis)
+#### [Numerical Analysis](Numerical analysis)
 
 ##### Lectures
 
