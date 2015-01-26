@@ -22,7 +22,7 @@
 
 ##### Lectures
 
-+ [X] [Calculus I (Princeton University)](https://www.youtube.com/playlistlist=PLGqzsq0erqU7U_XMHI1svO1jK8tGGNleM)
++ [X] [Calculus I (Princeton University)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7U_XMHI1svO1jK8tGGNleM)
 
 + [X] [Calculus II (Princeton University)](https://www.youtube.com/playlist?list=PLGqzsq0erqU4FoxPXSVE4Ay_BIOWLkjal)
 
