@@ -1,7 +1,7 @@
 #### Online Video Course on Mathematics
 ****
 
-+ [x] [Linear Algebra](http://en.wikipedia.org/wiki/Linear_algebra)
++ [x] [Linear Algebra](Courses#linear-algebra)
 
 ##### [Linear Algebra](http://en.wikipedia.org/wiki/Linear_algebra)
 
