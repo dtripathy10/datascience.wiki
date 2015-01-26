@@ -22,7 +22,13 @@
 
 ##### Lectures
 
-+ [ ] [Single Variable Calculus(MIT)](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
++ [X] [Calculus I (Princeton University)](https://www.youtube.com/playlistlist=PLGqzsq0erqU7U_XMHI1svO1jK8tGGNleM)
+
++ [X] [Calculus II (Princeton University)](https://www.youtube.com/playlist?list=PLGqzsq0erqU4FoxPXSVE4Ay_BIOWLkjal)
+
++ [X] [Calculus III: Multivariable Calculus (Princeton University)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7h6_bpE-CgJp4iX5aRju28)
+
++ [ ] [Single Variable Calculus (MIT)](http://ocw.mit.edu/courses/mathematics/18-01-single-variable-calculus-fall-2006/)
 
 + [ ] [Multivariable Calculus (MIT)](http://ocw.mit.edu/courses/mathematics/18-02-multivariable-calculus-fall-2007/index.htm)
 
