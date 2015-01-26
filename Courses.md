@@ -82,6 +82,8 @@
 
 + [ ] [Machine Learning](https://www.youtube.com/playlist?list=PLA89DCFA6ADACE599)
 
++ [ ] [Growth Model](https://www.youtube.com/view_play_list?p=6A1FD147A45EF50D)
+
 ##### Book
 
 + [ ] [Applied Mathematical Programming.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Applied%20Mathematical%20Programming.pdf)
