@@ -3,17 +3,17 @@
 
 + [ ] [Linear Algebra](Courses#linear-algebra)
 
-+ [ ] [Linear Algebra](Courses#linear-algebra)
++ [ ] [Calculus](Calculus)
 
-+ [ ] [Linear Algebra](Courses#linear-algebra)
++ [ ] [Probability](Probability)
 
-+ [ ] [Linear Algebra](Courses#linear-algebra)
++ [ ] [Statistics](Statistics)
 
-+ [ ] [Linear Algebra](Courses#linear-algebra)
++ [ ] [Optimization](Optimization)
 
 *************************************************************************
 
-##### [Linear Algebra](http://en.wikipedia.org/wiki/Linear_algebra)
+##### [Linear Algebra](Courses#linear-algebra)
 
 + [x] [Linear Algebra (Princeton)](https://www.youtube.com/playlist?list=PLGqzsq0erqU7w7ZrTZ-pWWk4-AOkiGEGp)
 
