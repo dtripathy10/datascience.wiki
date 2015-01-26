@@ -11,6 +11,8 @@
 
 + [X] [Optimization](Courses#optimization)
 
++ [X] [Numerical analysis](Courses#Numerical-analysis)
+
 *************************************************************************
 
 #### [Linear Algebra](Courses#linear-algebra)
@@ -131,3 +133,14 @@
 + [ ] [Probability for Math Science](https://www.youtube.com/playlist?list=PL5BE09709EECF36AA)
 
 + [ ] [Introductory Probability and Statistics for Business](https://www.youtube.com/playlist?list=PL02A86BB93BE23D65)
+
+***************************************************************************************************
+#### [Numerical analysis](Numerical analysis)
+
++ [ ] [Numerical Methods and Computation](http://nptel.ac.in/courses/122102009/)
+
++ [ ] [Numerical methods and programing](http://nptel.ac.in/courses/122106033/)
+
++ [ ] [Elementary Numerical Analysis](http://nptel.ac.in/courses/111101003/)
+
++ [ ] [Numerical methods of Ordinary and Partial Differential Equations](http://nptel.ac.in/courses/111105038/)
