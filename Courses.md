@@ -204,3 +204,9 @@
 + [ ] [Probability for Math Science](https://www.youtube.com/playlist?list=PL5BE09709EECF36AA)
 
 + [ ] [Introductory Probability and Statistics for Business](https://www.youtube.com/playlist?list=PL02A86BB93BE23D65)
+
++ [ ] [Probability - Stats-110 (Harvard)]()
+
++ [ ] [Inference - Stats-111 (Harvard)]()
+
++ [ ] [Stochastic Process- Stats-171 (Harvard)]()
