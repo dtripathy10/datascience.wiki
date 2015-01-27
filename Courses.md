@@ -205,6 +205,7 @@
 
 + [ ] [Introductory Probability and Statistics for Business](https://www.youtube.com/playlist?list=PL02A86BB93BE23D65)
 
+##### [Stats](http://www.stat.harvard.edu/Academics/StatTree2013.html)
 + [ ] [Probability - Stats-110 (Harvard)]()
 
 + [ ] [Inference - Stats-111 (Harvard)]()
