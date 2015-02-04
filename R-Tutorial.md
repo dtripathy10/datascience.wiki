@@ -8,6 +8,10 @@
 
 + Load data:  `data(SleepStudy)`
 
+#### Blog
+
++ [Hadley Wickham](http://had.co.nz/)
+
 #### Reference
 
 + http://www.stat.berkeley.edu/~s133/all2011.pdf
