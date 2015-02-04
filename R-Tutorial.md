@@ -2,7 +2,7 @@
 
 + [R](http://www.r-project.org/)
 
-+ [R Studio](http://www.rstudio.com/)
++ [RStudio](http://www.rstudio.com/)
 
 #### Environment Command
 
