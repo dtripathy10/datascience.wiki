@@ -12,9 +12,9 @@ It contains the cloud tools related to writing document and presentation.
 > + http://www.markschenk.com/tensegrity/latexexplanation.html
 
 
-#### Development Tools
-******
+##### Development Tools
+*****
 
 + [Sublime Text](http://www.sublimetext.com/)
-+ [Gams Plugin in Sublime Text](https://github.com/lolow/sublime-gams)
-+ [Sublime - Tut(1)](http://benmccormick.org/2013/01/01/sublime-text-for-javascript-configuration/)
++ [Gams Plugin for Sublime Text](https://github.com/lolow/sublime-gams)
++ [Sublime - Tutorial(1)](http://benmccormick.org/2013/01/01/sublime-text-for-javascript-configuration/)
