@@ -17,7 +17,7 @@ It contains the cloud tools related to writing document and presentation.
 > + http://www.markschenk.com/tensegrity/latexexplanation.html
 
 
-#### Development Tools
+#### Standalone Tools
 *****
 
 ###### Editor
