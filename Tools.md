@@ -14,7 +14,14 @@ It contains the cloud tools related to writing document and presentation.
 
 ##### Development Tools
 *****
+###### Editor
 
 + [Sublime Text](http://www.sublimetext.com/)
+
 + [Gams Plugin for Sublime Text](https://github.com/lolow/sublime-gams)
+
 + [Sublime - Tutorial(1)](http://benmccormick.org/2013/01/01/sublime-text-for-javascript-configuration/)
+
+###### Version Control
+
++ [Git](http://git-scm.com/)
