@@ -2,7 +2,11 @@
 
 + Clear the screen: `Ctrl-L`
 
-+ 
++ Install packages: `install.packages("ggplot2")`
+
++ Load library: `library(Lock5Data)`
+
++ Load data:  `data(SleepStudy)`
 
 #### Reference
 
