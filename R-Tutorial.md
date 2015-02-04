@@ -1,3 +1,9 @@
+#### Software
+
++ [R](http://www.r-project.org/)
+
++ [R Studio](http://www.rstudio.com/)
+
 #### Environment Command
 
 + Clear the screen: `Ctrl-L`
