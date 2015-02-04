@@ -1,1 +1,1 @@
-Clear the screen `Ctrl-L`
++ Clear the screen: ** `Ctrl-L`**
