@@ -4,7 +4,7 @@
 
 + [ ] [Linear Algebra (MIT)](http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/)
 
-+ [ ] [ Advanced Matrix Theory and Linear Algebra for Engineers (NPTEL)](http://nptel.ac.in/courses/)
++ [ ] [ Advanced Matrix Theory and Linear Algebra for Engineers (NPTEL)](http://nptel.ac.in/courses/111108066/)
 
 + [ ] [Coding the Matrix: Linear Algebra through Computer Science Applications (Coursera)](https://www.coursera.org/course/matrix)
 
