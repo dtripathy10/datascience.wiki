@@ -7,7 +7,7 @@
 
 + [ ] [Calculus](Calculus)
 
-+ [X] [Linear Algebra](Courses#linear-algebra)
++ [X] [Linear Algebra](https://github.com/dtripathy10/Mathematical-Programming/wiki/Linear-Algebra)
 
 + [ ] [Probability](Probability)
 
@@ -50,10 +50,6 @@
 + [ ] [Differential & Integral Calculus - UCLA](https://www.youtube.com/playlist?list=PL7854DBD2DB3B45A8)
 
 + [ ] [Calculus - UCI](http://ocw.uci.edu/courses/math_2b_calculus.html)
-
-*************************************************************************
-
-
 
 ***************************************************************************************************
 #### [Discrete Mathematics](Courses#Discrete-Mathematics)
