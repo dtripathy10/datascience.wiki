@@ -212,4 +212,4 @@
 
 + [ ] [Stochastic Process- Stats-171 (Harvard)]()
 
-+ [Statistics 100: Introduction to Quantitative Methods for the Social Sciences and Humanities (Harvard)](http://isites.harvard.edu/icb/icb.do?keyword=k82309)
++ [ ] [Statistics 100: Introduction to Quantitative Methods for the Social Sciences and Humanities (Harvard)](http://isites.harvard.edu/icb/icb.do?keyword=k82309)
