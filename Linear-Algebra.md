@@ -14,9 +14,9 @@
 
 + [ ] [Linear Dynamical Systems (Stanford)](http://stanford.edu/class/ee363/)
 
-+ [ ] [Computational Science and Engineering I](http://ocw.mit.edu/courses/mathematics/18-085-computational-science-and-engineering-i-fall-2008/)
++ [ ] [Computational Science and Engineering I (MIT)](http://ocw.mit.edu/courses/mathematics/18-085-computational-science-and-engineering-i-fall-2008/)
 
-+ [ ] [Mathematical Methods for Engineers II](http://ocw.mit.edu/courses/mathematics/18-086-mathematical-methods-for-engineers-ii-spring-2006/)
++ [ ] [Mathematical Methods for Engineers II (MIT)](http://ocw.mit.edu/courses/mathematics/18-086-mathematical-methods-for-engineers-ii-spring-2006/)
 
 ##### Book
 
