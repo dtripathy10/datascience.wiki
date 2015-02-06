@@ -28,6 +28,8 @@ It contains the cloud tools related to writing document and presentation.
 
 + [Sublime - Tutorial(1)](http://benmccormick.org/2013/01/01/sublime-text-for-javascript-configuration/)
 
++ [Project Setup](http://www.chromium.org/developers/sublime-text)
+
 ###### Version Control
 
 + [Git](http://git-scm.com/)
