@@ -1,23 +1,15 @@
-#### Mathematics
-****
+##### Course
 
-##### Analysis
++ [ ] [Calculus](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
 
-##### Theory
++ [] [Linear Algebra](https://github.com/dtripathy10/Mathematical-Programming/wiki/Linear-Algebra)
 
-+ [ ] [Calculus](Calculus)
++ [ ] [Discrete Mathematics](https://github.com/dtripathy10/Mathematical-Programming/wiki/Discrete-Mathematics)
 
-+ [X] [Linear Algebra](https://github.com/dtripathy10/Mathematical-Programming/wiki/Linear-Algebra)
++ [ ] [Probability and Statistics](https://github.com/dtripathy10/Mathematical-Programming/wiki/Probability-and-Statistics)
 
-+ [ ] [Probability](Probability)
++ [] [Mathematical Optimization](https://github.com/dtripathy10/Mathematical-Programming/wiki/Mathematical-Optimization)
 
-+ [ ] [Statistics](Statistics)
++ [ ] [Numerical Analysis](https://github.com/dtripathy10/Mathematical-Programming/wiki/Numerical-Analysis)
 
-##### Computation
-
-+ [X] [Optimization](Courses#optimization)
-
-+ [X] [Numerical Analysis](Courses#numerical-analysis)
-
-+ [X] [Discrete Mathematics](Courses#discrete-mathematics)
 
