@@ -1,6 +1,6 @@
 #### [Course Structure](http://www.stat.harvard.edu/Academics/StatTree2013.html)
 
-+ [Introductory]()
++ [Introductory](Probability-and-Statistics#introductory)
 
 + [Theoretical Foundation]()
 
