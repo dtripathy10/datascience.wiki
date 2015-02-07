@@ -10,7 +10,7 @@
 
 + [ ] [Stochastic Processes (NPTEL)](http://nptel.ac.in/courses/111106051/47)
 
-+ [ ] [Performance Evaluation of Computer Systems](http://nptel.ac.in/courses/106106048/)
++ [ ] [Performance Evaluation of Computer Systems (NPTEL)](http://nptel.ac.in/courses/106106048/)
 
 #####  [Harvard](https://www.youtube.com/user/Harvard)
 
