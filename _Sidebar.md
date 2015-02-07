@@ -1,4 +1,6 @@
-#### [```html Course```](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
+#### Course
+
+[**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
 
 [**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
 
