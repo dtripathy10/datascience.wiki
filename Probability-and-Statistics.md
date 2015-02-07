@@ -12,11 +12,15 @@
 
 + [ ] [Performance Evaluation of Computer Systems (NPTEL)](http://nptel.ac.in/courses/106106048/)
 
-#####  [Harvard](https://www.youtube.com/user/Harvard)
 
-+ [ ] [Statistics 110: Probability](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo)
++ [X] [Introduction to Probability- Stats-110 (Harvard)](http://projects.iq.harvard.edu/stat110/home)
 
-+ [ ] [Regression Analysis](http://nptel.ac.in/courses/111105042/36)
++ [X] [Introduction to Probability- Stats-110 Video (Harvard)](http://isites.harvard.edu/icb/icb.do?keyword=k104821&pageid=icb.page676263)
+
++ [X] [Inference - Stats-111 (Harvard)](http://isites.harvard.edu/icb/icb.do?keyword=k101665&pageid=icb.page651024)
+
+
+
 
 #####  [Youtube](https://www.youtube.com/)
 
@@ -24,10 +28,6 @@
 
 + [ ] [Introductory Probability and Statistics for Business](https://www.youtube.com/playlist?list=PL02A86BB93BE23D65)
 
-##### [Stats](http://www.stat.harvard.edu/Academics/StatTree2013.html)
-+ [X] [Probability - Stats-110 (Harvard)](http://projects.iq.harvard.edu/stat110/home)http://isites.harvard.edu/icb/icb.do?keyword=k104821&pageid=icb.page676263
-
-+ [X] [Inference - Stats-111 (Harvard)](http://isites.harvard.edu/icb/icb.do?keyword=k101665&pageid=icb.page651024)
 
 + [ ] [Stochastic Process- Stats-171 (Harvard)]()
 
