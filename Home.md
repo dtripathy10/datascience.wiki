@@ -1,5 +1,4 @@
 ##### Course
-****
 
 + [ ] [Calculus](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
 
@@ -15,20 +14,19 @@
 
 
 ##### Tutorial
-****
 
-[**Calculus**](Mathematics)
++ [ ] [Calculus](Mathematics)
 
-[**Linear Algebra**](Mathematics)
++ [ ] [Linear Algebra](Mathematics)
 
-[**Discrete Mathematics**](Mathematics)
++ [ ] [Discrete Mathematics](Mathematics)
 
-[**Probability and Statistics**](Mathematics)
++ [ ] [Probability and Statistics](Mathematics)
 
-[**Mathematical Optimization**](Mathematics)
++ [ ] [Mathematical Optimization](Mathematics)
 
-[**Numerical Analysis**](Mathematics)
++ [ ] [Numerical Analysis](Mathematics)
 
-[**Software Tools**](Mathematics)
++ [ ] [Software Tools](Mathematics)
 
-[**Projects**](Mathematics)
++ [ ] [Projects](Mathematics)
