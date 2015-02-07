@@ -49,7 +49,7 @@
 
 + [X] [Inference - Stats-111 (Harvard)](http://isites.harvard.edu/icb/icb.do?keyword=k101665&pageid=icb.page651024)
 
-##### Applied Foundation
+##### Applied/Computation Foundation
 
 + [ ] [Statistics 135 - Statistical Computing Software (harvard)](http://www.markirwin.net/stat135/)
 
