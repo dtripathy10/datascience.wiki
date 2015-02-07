@@ -6,7 +6,7 @@
 
 [**Linear Algebra**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Linear-Algebra)
 
-[**Discrete Mathematics**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Discrete-Mathematics)
+[**Theoretical computer science**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Theoretical-computer-science)
 
 [**Probability and Statistics**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Probability-and-Statistics)
 
