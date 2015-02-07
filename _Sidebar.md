@@ -1,6 +1,6 @@
 #### Formal Science
 
-[**Home**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
+:100: [**Home**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
 
 :one: [**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
 
