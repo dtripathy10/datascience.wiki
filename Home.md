@@ -6,7 +6,7 @@
 
 + [ ] [Domain](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
 
-##### Course
+##### Formal Science
 
 + [ ] [Calculus](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
 
