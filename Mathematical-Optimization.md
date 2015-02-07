@@ -45,18 +45,3 @@
 + [ ] [Introduction to Linear Optimization.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Introduction%20to%20Linear%20Optimization.pdf)
 
 + [ ] [Optimization of Chemical Processes.pdf](https://github.com/dtripathy10/Mathematical-Optimization/blob/master/docs/books/Optimization%20of%20Chemical%20Processes.pdf)
-
-***************************************************************************************************
-#### [Numerical Analysis](Numerical analysis)
-
-##### Lectures
-
-+ [ ] [Numerical Methods and Computation](http://nptel.ac.in/courses/122102009/)
-
-+ [ ] [Numerical methods and programing](http://nptel.ac.in/courses/122106033/)
-
-+ [ ] [Elementary Numerical Analysis](http://nptel.ac.in/courses/111101003/)
-
-+ [ ] [Numerical methods of Ordinary and Partial Differential Equations](http://nptel.ac.in/courses/111105038/)
-
-
