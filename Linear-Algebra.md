@@ -6,6 +6,8 @@
 
 + [ ] [ Advanced Matrix Theory and Linear Algebra for Engineers (NPTEL)](http://nptel.ac.in/courses/111108066/)
 
++ [ ] [Linear Algebra (NPTEL)](http://nptel.ac.in/courses/111106051/47)
+
 + [ ] [Coding the Matrix: Linear Algebra through Computer Science Applications (Coursera)](https://www.coursera.org/course/matrix)
 
 + [ ] [Introduction to Matrix Methods (Stanford)](http://stanford.edu/class/ee103/)
