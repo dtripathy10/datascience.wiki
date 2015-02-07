@@ -1,33 +1,33 @@
 #### Course
 
-[**Calculus**](wiki/Tut:--Probability-and-Statistics)
+[**Calculus**](wiki/Calculus)
 
-[**Linear Algebra**](Mathematics)
+[**Linear Algebra**](wiki/Linear-Algebra)
 
-[**Discrete Mathematics**](Mathematics)
+[**Discrete Mathematics**](wiki/Discrete-Mathematics)
 
-[**Probability and Statistics**](Mathematics)
+[**Probability and Statistics**](wiki/Probability-and-Statistics)
 
-[**Mathematical Optimization**](Mathematics)
+[**Mathematical Optimization**](wiki/Mathematical-Optimization)
 
-[**Numerical Analysis**](Mathematics)
+[**Numerical Analysis**](wiki/Numerical-Analysis)
 
 ************************************************
 
 #### Tutorial
 
-[**Calculus**](Mathematics)
+[**Calculus**](wiki/Tut:-Discrete-Mathematics)
 
-[**Linear Algebra**](Mathematics)
+[**Linear Algebra**](wiki/Tut:-Discrete-Mathematics)
 
-[**Discrete Mathematics**](Mathematics)
+[**Discrete Mathematics**](wiki/Tut:-Discrete-Mathematics)
 
-[**Probability and Statistics**](Mathematics)
+[**Probability and Statistics**](wiki/Tut:-Discrete-Mathematics)
 
-[**Mathematical Optimization**](Mathematics)
+[**Mathematical Optimization**](wiki/Tut:-Discrete-Mathematics)
 
-[**Numerical Analysis**](Mathematics)
+[**Numerical Analysis**](wiki/Tut:-Discrete-Mathematics)
 
-[**Software Tools**](Mathematics)
+[**Software Tools**](wiki/Tut:-Discrete-Mathematics)
 
 [**Projects**](wiki/Projects)
