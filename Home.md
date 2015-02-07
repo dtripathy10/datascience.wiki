@@ -15,7 +15,7 @@
 
 ##### Tutorial
 
-+ [ ] [Calculus](Mathematics)
++ [ ] [Calculus](https://github.com/dtripathy10/Mathematical-Programming/blob/master/data/wiki/markdown/Calculus/index.md)
 
 + [ ] [Linear Algebra](Mathematics)
 
