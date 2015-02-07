@@ -1,9 +1,15 @@
-#### Mathematics
+#### Tutorial
 
-[**MO/Mathematics**](Mathematics)
+[**Calculus**](Mathematics)
 
-[**Mathematics**](Mathematics)
+[**Linear Algebra**](Mathematics)
 
-[**Mathematics**](Mathematics)
+[**Discrete Mathematics**](Mathematics)
 
-[**Mathematics**](Mathematics)
+[**Probability and Statistics**](Mathematics)
+
+[**Mathematical Optimization**](Mathematics)
+
+[**Numerical Analysis**](Mathematics)
+
+[**Software Tools**](Mathematics)
