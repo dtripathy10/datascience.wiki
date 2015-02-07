@@ -1,3 +1,9 @@
+##### Application
+
++ [ ] [Projects](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
+
++ [ ] [Software Tools](https://github.com/dtripathy10/Mathematical-Programming/wiki/Software-Tools)
+
 ##### Course
 
 + [ ] [Calculus](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
@@ -26,7 +32,3 @@
 + [ ] [Mathematical Optimization](Mathematics)
 
 + [ ] [Numerical Analysis](Mathematics)
-
-+ [ ] [Software Tools](Mathematics)
-
-+ [ ] [Projects](Mathematics)
