@@ -2,17 +2,17 @@
 
 [**Home**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
 
-[**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
+:one: [**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
 
-[**Linear Algebra**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Linear-Algebra)
+:two: [**Linear Algebra**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Linear-Algebra)
 
-[**Theoretical computer science**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Theoretical-computer-science)
+:three: [**Theoretical computer science**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Theoretical-computer-science)
 
-[**Probability and Statistics**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Probability-and-Statistics)
+:four: [**Probability and Statistics**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Probability-and-Statistics)
 
-[**Mathematical Optimization**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Mathematical-Optimization)
+:five: [**Mathematical Optimization**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Mathematical-Optimization)
 
-[**Numerical Analysis**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Numerical-Analysis)
+:six: [**Numerical Analysis**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Numerical-Analysis)
 
 ************************************************
 
