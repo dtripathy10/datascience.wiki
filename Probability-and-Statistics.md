@@ -1,3 +1,15 @@
+#### [Course Structure](http://www.stat.harvard.edu/Academics/StatTree2013.html)
+
++ [Introductory]()
+
++ [Theoretical Foundation]()
+
++ [Applied/Computation Foundation]()
+
++ [Design Foundation]()
+
++ [Application to Specific Domain]()
+
 #### Theoretical Foundation
 
 + [X] [Probability and Statistics (NPTEL)](http://nptel.ac.in/courses/111105041/)
@@ -21,7 +33,7 @@
 
 + [X] [Probability for Math Science (UCLA)](https://www.youtube.com/playlist?list=PL5BE09709EECF36AA)
 
-#### [Applied Foundation](http://www.stat.harvard.edu/Academics/StatTree2013.html)
+#### Applied Foundation
 
 + [ ] [Statistics 100: Introduction to Quantitative Methods for the Social Sciences and Humanities (Harvard)](http://isites.harvard.edu/icb/icb.do?keyword=k82309)
 
