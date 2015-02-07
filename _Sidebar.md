@@ -1,6 +1,6 @@
 #### Course
 
-[**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
+[**Home**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
 
 [**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
 
@@ -16,7 +16,7 @@
 
 ************************************************
 
-#### [Tutorial](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
+#### Tutorial
 
 [**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
 
