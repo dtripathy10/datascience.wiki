@@ -1,4 +1,4 @@
-#### Courses
+#### Course
 
 [**Calculus**](Mathematics)
 
