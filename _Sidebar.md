@@ -1,11 +1,7 @@
 ####  Mathematics
 
 ***
-
-[X]()
-
-[T]()
-
-[X]()
-
-[F]()
+[[link]]
+[[link]]
+[[link]]
+[[link]]
