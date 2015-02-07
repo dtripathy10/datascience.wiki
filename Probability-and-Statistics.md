@@ -10,19 +10,7 @@
 
 + [ ] [Stochastic Processes (NPTEL)](http://nptel.ac.in/courses/111106051/47)
 
-##### [NPTEL](http://nptel.ac.in/)
-
 + [ ] [Performance Evaluation of Computer Systems](http://nptel.ac.in/courses/106106048/)
-
-+ [ ] [Probability and Statistics](http://nptel.ac.in/courses/111105041/)
-
-+ [ ] [Statistical Inference](http://nptel.ac.in/courses/111105043/)
-
-+ [ ] [Probability Theory and Applications](http://nptel.ac.in/courses/111104079/)
-
-+ [ ] [Introduction to Stochastic Processes](http://nptel.ac.in/courses/111102014/)
-
-+ [ ] [Regression Analysis](http://nptel.ac.in/courses/111105042/36)
 
 #####  [Harvard](https://www.youtube.com/user/Harvard)
 
