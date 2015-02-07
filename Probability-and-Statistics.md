@@ -49,14 +49,9 @@
 
 ##### Applied Foundation
 
-
++ [ ] [Statistics 135 - Statistical Computing Software (harvard)](http://www.markirwin.net/stat135/)
 
 + [ ] [CS 109 Data Science (harvard)](http://cs109.github.io/2014/)
 
-
-+ [ ] [Stochastic Process- Stats-171 (Harvard)](http://www.markirwin.net/teaching.html)
-
-+ [ ] [Statistics 135 - Statistical Computing Software (harvard)](http://www.markirwin.net/stat135/)
-
-+ [ ] [http://www.markirwin.net/teaching.html](http://www.markirwin.net/teaching.html)
++ [ ] [Bayesian Data Analysis (Harvard)](http://www.markirwin.net/stat220/)
 
