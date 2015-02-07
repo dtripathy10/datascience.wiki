@@ -1,6 +1,6 @@
 #### Course
 
-[**Calculus**](Mathematics)
+[**Calculus**](wiki/Tut:--Probability-and-Statistics)
 
 [**Linear Algebra**](Mathematics)
 
@@ -30,4 +30,4 @@
 
 [**Software Tools**](Mathematics)
 
-[**Projects**](Mathematics)
+[**Projects**](wiki/Projects)
