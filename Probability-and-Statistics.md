@@ -2,7 +2,7 @@
 
 + [Introductory](Probability-and-Statistics#introductory)
 
-+ [Theoretical Foundation]()
++ [Theoretical Foundation](Probability-and-Statistics#theoretical-foundation)
 
 + [Applied/Computation Foundation]()
 
