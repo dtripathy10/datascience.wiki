@@ -1,4 +1,4 @@
-#### `Tutorial`
+#### Tutorial
 
 [**Calculus**](Mathematics)
 
