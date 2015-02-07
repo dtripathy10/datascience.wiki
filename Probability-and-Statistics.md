@@ -59,3 +59,4 @@
 
 + [ ] [Probabilistic Graphical Models (Coursera)](https://www.coursera.org/course/pgm)
 
++ [ ] [Statistics 202: Statistical Aspects of Data Mining (Google)](http://www.stats202.com/)
