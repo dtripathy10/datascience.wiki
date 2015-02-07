@@ -1,11 +1,3 @@
-##### Application
-
-+ [ ] [Project](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
-
-+ [ ] [Software Tool](https://github.com/dtripathy10/Mathematical-Programming/wiki/Software-Tools)
-
-+ [ ] [Domain](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
-
 ##### Formal Science
 
 + [ ] [Calculus](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
@@ -19,6 +11,14 @@
 + [ ] [Mathematical Optimization](https://github.com/dtripathy10/Mathematical-Programming/wiki/Mathematical-Optimization)
 
 + [ ] [Numerical Analysis](https://github.com/dtripathy10/Mathematical-Programming/wiki/Numerical-Analysis)
+
+##### Application
+
++ [ ] [Project](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
+
++ [ ] [Software Tool](https://github.com/dtripathy10/Mathematical-Programming/wiki/Software-Tools)
+
++ [ ] [Domain](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
 
 
 ##### Tutorial
