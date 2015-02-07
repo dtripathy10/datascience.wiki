@@ -1,4 +1,4 @@
-#### Course
+#### Formal Science
 
 [**Home**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
 
