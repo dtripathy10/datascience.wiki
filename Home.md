@@ -1,8 +1,8 @@
 ##### Application
 
-+ [ ] [Projects](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
++ [ ] [Project](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
 
-+ [ ] [Software Tools](https://github.com/dtripathy10/Mathematical-Programming/wiki/Software-Tools)
++ [ ] [Software Tool](https://github.com/dtripathy10/Mathematical-Programming/wiki/Software-Tools)
 
 ##### Course
 
