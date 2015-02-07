@@ -1,6 +1,5 @@
-#### Tutorial
+#### `Tutorial`
 
-***
 [**Calculus**](Mathematics)
 
 [**Linear Algebra**](Mathematics)
