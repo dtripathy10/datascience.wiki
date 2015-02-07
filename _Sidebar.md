@@ -1,33 +1,33 @@
 #### Course
 
-[**Calculus**](wiki/Calculus)
+[**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
 
-[**Linear Algebra**](wiki/Linear-Algebra)
+[**Linear Algebra**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Linear-Algebra)
 
-[**Discrete Mathematics**](wiki/Discrete-Mathematics)
+[**Discrete Mathematics**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Discrete-Mathematics)
 
-[**Probability and Statistics**](wiki/Probability-and-Statistics)
+[**Probability and Statistics**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Probability-and-Statistics)
 
-[**Mathematical Optimization**](wiki/Mathematical-Optimization)
+[**Mathematical Optimization**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Mathematical-Optimization)
 
-[**Numerical Analysis**](wiki/Numerical-Analysis)
+[**Numerical Analysis**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Numerical-Analysis)
 
 ************************************************
 
 #### Tutorial
 
-[**Calculus**](wiki/Tut:-Discrete-Mathematics)
+[**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
 
-[**Linear Algebra**](wiki/Tut:-Discrete-Mathematics)
+[**Linear Algebra**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
 
-[**Discrete Mathematics**](wiki/Tut:-Discrete-Mathematics)
+[**Discrete Mathematics**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
 
-[**Probability and Statistics**](wiki/Tut:-Discrete-Mathematics)
+[**Probability and Statistics**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
 
-[**Mathematical Optimization**](wiki/Tut:-Discrete-Mathematics)
+[**Mathematical Optimization**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
 
-[**Numerical Analysis**](wiki/Tut:-Discrete-Mathematics)
+[**Numerical Analysis**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
 
-[**Software Tools**](wiki/Tut:-Discrete-Mathematics)
+[**Software Tools**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
 
-[**Projects**](wiki/Projects)
+[**Projects**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
