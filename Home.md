@@ -12,15 +12,6 @@
 
 + [ ] [Numerical Analysis](https://github.com/dtripathy10/Mathematical-Programming/wiki/Numerical-Analysis)
 
-##### Application
-
-+ [ ] [Project](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
-
-+ [ ] [Software Tool](https://github.com/dtripathy10/Mathematical-Programming/wiki/Software-Tools)
-
-+ [ ] [Domain](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
-
-
 ##### Tutorial
 
 + [ ] [Calculus](https://github.com/dtripathy10/Mathematical-Programming/blob/master/data/wiki/markdown/Calculus/index.md)
@@ -34,3 +25,11 @@
 + [ ] [Mathematical Optimization](Mathematics)
 
 + [ ] [Numerical Analysis](Mathematics)
+
+##### Application
+
++ [ ] [Project](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
+
++ [ ] [Software Tool](https://github.com/dtripathy10/Mathematical-Programming/wiki/Software-Tools)
+
++ [ ] [Domain](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
