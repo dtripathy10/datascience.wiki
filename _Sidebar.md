@@ -1,6 +1,6 @@
 #### Mathematics
 
-[**Mathematics**](Mathematics)
+[**MO/Mathematics**](Mathematics)
 
 [**Mathematics**](Mathematics)
 
