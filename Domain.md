@@ -1,5 +1,3 @@
-### Social Science
-
 ##### Economics
 
 + [ ] [Saul Levmore: Monopolies as an Introduction to Economics](https://www.youtube.com/watch?v=FK2qHyF-8u8)
