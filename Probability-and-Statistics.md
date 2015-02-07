@@ -60,3 +60,5 @@
 + [ ] [Probabilistic Graphical Models (Coursera)](https://www.coursera.org/course/pgm)
 
 + [ ] [Statistics 202: Statistical Aspects of Data Mining (Google)](http://www.stats202.com/)
+
++ [X] [Stochastic Hydrology (Time Series Analysis) (NPTEL)](http://nptel.ac.in/courses/105108079/)
