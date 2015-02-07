@@ -27,6 +27,8 @@
 
 + [X] [Probability for Math Science (UCLA)](https://www.youtube.com/playlist?list=PL5BE09709EECF36AA)
 
++ [ ] [Bayesian statistics made simple](https://www.youtube.com/watch?v=fH_as3eZ5YU&list=PLnTIjcLzsfCuWx-Yue7zbfv3PFhr4miSe&index=1)
+
 ##### Theoretical Foundation
 
 + [X] [Probability and Statistics (NPTEL)](http://nptel.ac.in/courses/111105041/)
@@ -54,4 +56,6 @@
 + [ ] [CS 109 Data Science (harvard)](http://cs109.github.io/2014/)
 
 + [ ] [Bayesian Data Analysis (Harvard)](http://www.markirwin.net/stat220/)
+
++ [ ] [Probabilistic Graphical Models (Coursera)](https://www.coursera.org/course/pgm)
 
