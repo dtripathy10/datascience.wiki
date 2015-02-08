@@ -16,6 +16,10 @@ It contains the cloud tools related to writing document and presentation.
 
 > + http://www.markschenk.com/tensegrity/latexexplanation.html
 
+> + http://www.rpi.edu/dept/arc/training/latex/class-slides-unix.pdf
+
+> + http://www.ling.upenn.edu/advice/latex/starting.html
+
 
 #### Standalone Tools
 *****
