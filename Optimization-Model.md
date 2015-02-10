@@ -1,0 +1,1 @@
++ [ ] [Understanding and Optimizing Inventory in Supply Chains](https://www.youtube.com/watch?v=Fp60MC-PRag)
