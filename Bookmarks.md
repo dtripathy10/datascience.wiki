@@ -2,4 +2,4 @@
 
 + [Culture as constraint or resource: essentialist versus non-essentialist views](http://owww.brookes.ac.uk/schools/education/eal/jl-archive/jl-bestof/18.pdf)
 
-+ [Resource(wiki)](http://en.wikipedia.org/wiki/Resource)
++ [Resource (wiki)](http://en.wikipedia.org/wiki/Resource)
