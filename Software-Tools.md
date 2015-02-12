@@ -10,6 +10,8 @@ It contains the cloud tools related to writing document and presentation.
 
 > + https://pages.github.com/
 
+> + https://github.com/jisaacks/GitGutter
+
 > + https://github.com/k4rtik/latex-project-report-template/blob/master/report.tex
 
 > + http://www.khirevich.com/latex/font/
