@@ -14,6 +14,8 @@ It contains the cloud tools related to writing document and presentation.
 
 > + https://github.com/k4rtik/latex-project-report-template/blob/master/report.tex
 
+> + https://github.com/kemayo/sublime-text-git
+
 > + http://www.khirevich.com/latex/font/
 
 > + http://www.markschenk.com/tensegrity/latexexplanation.html
