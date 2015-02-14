@@ -33,3 +33,5 @@
 + [ ] [Software Tool](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
 
 + [ ] [Domain](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
+
++ [ ] [Miscellaneous](https://github.com/dtripathy10/Mathematical-Programming/wiki/Miscellaneous)
