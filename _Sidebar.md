@@ -16,7 +16,7 @@
 
 ************************************************
 
-#### Tutorial
+#### Daily Soap
 
 [**Tutorial**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tutorial)
 
