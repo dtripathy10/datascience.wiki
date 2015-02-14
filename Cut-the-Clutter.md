@@ -1,3 +1,54 @@
+## Terminology
+
++ `Subject`, `Noun`, `Pronoun`, `Gerunds` , `Participles` , `Infinitives`,`Subject Complement`, `Direct Object`, `Indirect Object`,`Prepositional Phrases`,`Relative clause`
+
+### Subject Complement
+
+`Form : ` `Sub-LV-Complement`
+
+```html
+Complement
+   predicate nominative
+   predicate adjective
+```
+
+`Example:` is, are, was, were, seem, feel, appear, become, smell, taste
+
++ Linking verb does not mean anything, it just joins the subject and predicate
+
++ _predicate nominative:_ `Louis was president of the student body.` `was is =`. We can swap it.
+
++ _predicate adjective:_ `Ramona became angry when the bus was late.` `became  use for describe something usually senesor`. 
+
+**References**
+
+_`Subject Complement`_
+
++ http://www.chompchomp.com/terms/subjectcomplement.htm
+
+_`Direct Object`_
+
++ http://www.chompchomp.com/terms/directobject.htm
+
+_`Indirect Object`_
+
++ http://www.chompchomp.com/terms/indirectobject.htm
+
+************************************************************************
+### Relative clause
+
++ `Function:`  adjective, adverb.
+
++ `Example:` which, whom, when, where........
+
+**References**
+
++ http://www.chompchomp.com/terms/relativeclause.htm
+
++ http://en.wikipedia.org/wiki/Relative_clause
+
+
+************************************************************************
 ### Prepositional Phrases
 
 + `Function:`  adjective, adverb.
