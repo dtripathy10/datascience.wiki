@@ -19,7 +19,7 @@
 
 [**Tutorial**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tutorial)
 
-[**Software Tools**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
+[**Tools**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
 
 [**Projects**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
 
