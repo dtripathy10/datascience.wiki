@@ -10,4 +10,6 @@
 
 + [Tools for Large-scale Computing](Tools-for-Large-scale-Computing)
 
++ [Tools for Writing](Tools-for-Writing)
+
 + [Miscelaneous Tool](Software-Tools)
