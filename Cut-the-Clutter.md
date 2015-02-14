@@ -14,7 +14,7 @@
 
 **References**
 
-_Prepositional Phrases_
+_`Prepositional Phrases`_
 
 + http://www.chompchomp.com/terms/prepositionalphrase.htm
 
@@ -26,11 +26,11 @@ _Prepositional Phrases_
 
 + https://owl.english.purdue.edu/owl/resource/594/02/
 
-_Gerunds, Participles, and Infinitives_
+_`Gerunds, Participles, and Infinitives`_
 
 + https://owl.english.purdue.edu/owl/resource/627/04/
 
-_Remove Prepositional Phrases_
+_`Remove Prepositional Phrases`_
 
 + http://grammar.about.com/od/basicsentencegrammar/a/preppharrange.htm
 
