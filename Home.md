@@ -30,6 +30,6 @@
 
 + [ ] [Project](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
 
-+ [ ] [Software Tool](https://github.com/dtripathy10/Mathematical-Programming/wiki/Software-Tools)
++ [ ] [Software Tool](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
 
 + [ ] [Domain](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
