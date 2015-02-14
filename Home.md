@@ -1,37 +1,28 @@
-##### Formal Science
+#### Formal Science
 
-+ [ ] [Calculus](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
++ [ ] [**Home**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Home)
 
-+ [ ] [Linear Algebra](https://github.com/dtripathy10/Mathematical-Programming/wiki/Linear-Algebra)
++ [ ] [**Calculus**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Calculus)
 
-+ [ ] [Theoretical computer science](https://github.com/dtripathy10/Mathematical-Programming/wiki/Theoretical-computer-science)
++ [ ] [**Linear Algebra**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Linear-Algebra)
 
-+ [ ] [Probability and Statistics](https://github.com/dtripathy10/Mathematical-Programming/wiki/Probability-and-Statistics)
++ [ ] [**Theoretical computer science**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Theoretical-computer-science)
 
-+ [ ] [Mathematical Optimization](https://github.com/dtripathy10/Mathematical-Programming/wiki/Mathematical-Optimization)
++ [ ] [**Probability and Statistics**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Probability-and-Statistics)
 
-+ [ ] [Numerical Analysis](https://github.com/dtripathy10/Mathematical-Programming/wiki/Numerical-Analysis)
++ [ ] [**Mathematical Optimization**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Mathematical-Optimization)
 
-##### Tutorial
++ [ ] [**Numerical Analysis**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Numerical-Analysis)
 
-+ [ ] [Calculus](https://github.com/dtripathy10/Mathematical-Programming/blob/master/data/wiki/markdown/Calculus/index.md)
+************************************************
+#### Daily Soap
 
-+ [ ] [Linear Algebra](Mathematics)
++ [ ] [**Tutorial**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tutorial)
 
-+ [ ] [Discrete Mathematics](Mathematics)
++ [ ] [**Software Tools**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
 
-+ [ ] [Probability and Statistics](Mathematics)
++ [ ] [**Projects**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
 
-+ [ ] [Mathematical Optimization](Mathematics)
++ [ ] [**Domain**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
 
-+ [ ] [Numerical Analysis](Mathematics)
-
-##### Application
-
-+ [ ] [Project](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
-
-+ [ ] [Software Tool](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
-
-+ [ ] [Domain](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
-
-+ [ ] [Miscellaneous](https://github.com/dtripathy10/Mathematical-Programming/wiki/Miscellaneous)
++ [ ] [**Miscellaneous**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Miscellaneous)
