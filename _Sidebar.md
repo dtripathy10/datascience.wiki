@@ -19,9 +19,9 @@
 
 [**Tutorial**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tutorial)
 
-[**Tools**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
+[**Tool**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
 
-[**Projects**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
+[**Project**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
 
 [**Domain**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Domain)
 
