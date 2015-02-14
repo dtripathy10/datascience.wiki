@@ -1,6 +1,6 @@
 ### Prepositional Phrases
 
-+ It functions as a adjective and adverb.
++ `Functions:`  adjective, adverb.
 
 + `Example:` in, of, about, over, to(unless infinitive)........
 
