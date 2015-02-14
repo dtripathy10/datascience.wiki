@@ -25,3 +25,11 @@ _Prepositional Phrases_
 _Gerunds, Participles, and Infinitives_
 
 + https://owl.english.purdue.edu/owl/resource/627/04/
+
+_Remove Prepositional Phrases_
+
++ http://grammar.about.com/od/basicsentencegrammar/a/preppharrange.htm
+
++ http://www.dailywritingtips.com/5-ways-to-reduce-use-of-prepositions/
+
++ http://russellink.org/wp-content/uploads/2014/03/Clean-the-Clutter-of-your-Words.pdf
