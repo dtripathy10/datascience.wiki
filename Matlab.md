@@ -1,1 +1,1 @@
-+ [ ] [Engineering CEE 20: Engineering Problem Solving (UCIrvine)](https://www.youtube.com/playlist?list=PLqOZ6FD_RQ7knT8fKhloW9x2yOH0AUDfo)
++ [Engineering CEE 20: Engineering Problem Solving (UCIrvine)](https://www.youtube.com/playlist?list=PLqOZ6FD_RQ7knT8fKhloW9x2yOH0AUDfo)
