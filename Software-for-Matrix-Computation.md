@@ -11,3 +11,11 @@
 ##### Excel
 
 + [Computational Techniques(NPTEL)](http://nptel.ac.in/courses/103106074/)
+
+##### Project
+
++ [Scientific Computing (Coursera)](https://class.coursera.org/scientificcomp-006)
+
++ [Computational Methods for Data Analysis (Coursera)](https://class.coursera.org/compmethods-005)
+
++ [Financial Engineering and Risk Management Part I (Coursera)](https://www.coursera.org/learn/financialengineering1/outline?module=kpDBq)
