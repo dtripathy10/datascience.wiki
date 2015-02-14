@@ -1,6 +1,4 @@
-### Cut the Clutter
-
-##### Prepositional Phrases
+### Prepositional Phrases
 
 + in, of, about, over, to(unless infinitive)........
 
