@@ -30,6 +30,6 @@
 
 [**Numerical Analysis**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
 
-[**Software Tools**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tut:-Discrete-Mathematics)
+[**Software Tools**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
 
 [**Projects**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
