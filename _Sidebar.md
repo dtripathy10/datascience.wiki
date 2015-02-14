@@ -15,7 +15,6 @@
 [**Numerical Analysis**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Numerical-Analysis)
 
 ************************************************
-
 #### Daily Soap
 
 [**Tutorial**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tutorial)
