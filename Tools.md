@@ -4,4 +4,6 @@
 
 + [Software for Mathematical Optimization](Software-for-Mathematical-Optimization)
 
++ [Software for Spatial Analysis](Software-for-Spatial-Analysis)
+
 + [Miscelaneous Tool](Software-Tools)
