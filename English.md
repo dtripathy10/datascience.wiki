@@ -1,9 +1,22 @@
+##### Conjunction
+
 ## Terminology
 
 `Subject`, `Noun`, `Pronoun`, `Gerunds` , `Participles` , `Infinitives`,`Subject Complement`, `Direct Object`, `Indirect Object`,`Prepositional Phrases`,`Relative clause`
 
 ******************************
+##### Conjunction
 
++ http://ocw.uniovi.es/pluginfile.php/4729/mod_page/content/1/connectors.pdf
+
++ https://www.sec.gov/pdf/handbook.pdf
+
++ http://www.hippocampus.org/files/Crafting%20an%20Effective%20Writer%20Course%20Reader.pdf
+
++ https://www.dur.ac.uk/resources/careers-advice/students/CVcoveringletter/Coveringletters.pdf
+
+
+*****************************
 ### Subject Complement
 
 `Form : ` `Sub-LV-Complement`
