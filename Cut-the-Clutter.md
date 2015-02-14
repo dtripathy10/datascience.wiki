@@ -1,6 +1,8 @@
 ## Terminology
 
-+ `Subject`, `Noun`, `Pronoun`, `Gerunds` , `Participles` , `Infinitives`,`Subject Complement`, `Direct Object`, `Indirect Object`,`Prepositional Phrases`,`Relative clause`
+`Subject`, `Noun`, `Pronoun`, `Gerunds` , `Participles` , `Infinitives`,`Subject Complement`, `Direct Object`, `Indirect Object`,`Prepositional Phrases`,`Relative clause`
+
+******************************
 
 ### Subject Complement
 
