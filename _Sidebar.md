@@ -33,3 +33,5 @@
 [**Software Tools**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Tools)
 
 [**Projects**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Projects)
+
+[**Miscellaneous**](https://github.com/dtripathy10/Mathematical-Programming/wiki/Miscellaneous)
