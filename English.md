@@ -1,0 +1,29 @@
+### Cut the Clutter
+
+##### Prepositional Phrases
+
++ in, of, about, over, to(unless infinitive)........
+
+**Example**
+
++ ~~The idea of the student was good.~~ `The student's idea was good`
+
++ ~~The cause of our school's failure at teaching basic skill is not understanding the influence of cultural background on learning.~~ `Our schools have failed to teach basic skills because educators do not understand how cultural backgrounds influence learning`
+
++ ~~A revision of the program will result in increases in our efficiency in the servicing of our customers.~~ `If we revise the program, we can serve our customer more efficiently.`
+
+**References**
+
+_Prepositional Phrases_
+
++ http://www.chompchomp.com/terms/prepositionalphrase.htm
+
++ http://www.towson.edu/ows/prepositions.htm
+
++ https://owl.english.purdue.edu/owl/resource/594/01/
+
++ https://owl.english.purdue.edu/owl/resource/594/02/
+
+_Gerunds, Participles, and Infinitives_
+
++ https://owl.english.purdue.edu/owl/resource/627/04/
