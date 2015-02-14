@@ -2,7 +2,7 @@
 
 + It functions as a adjective and adverb.
 
-+ in, of, about, over, to(unless infinitive)........
++ `Example:` in, of, about, over, to(unless infinitive)........
 
 **Example**
 
